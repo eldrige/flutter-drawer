@@ -25,4 +25,5 @@ The drawer widget is a widget that allows you to add a drawer to your app.
 ## Screenshots
 
 ![Screenshot 1](screenshots/screenshot_1.png)
+
 ![Screenshot 2](screenshots/screenshot_2.png)
