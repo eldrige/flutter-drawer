@@ -1,16 +1,28 @@
-# flutter_application_1
+# Drawer
 
-A new Flutter project.
+A flutter app demonstrating the drawer flutter widget.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Make sure to have flutter installed on your machine.
+To get started, run:
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## One line description
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The drawer widget is a widget that allows you to add a drawer to your app.
+
+## Attributes
+
+- `child`: The child widget to be displayed in the drawer.
+- `width`: The width of the drawer.
+- `elevation`: The elevation of the drawer.
+
+## Screenshots
+
+![Screenshot 1](screenshots/screenshot_1.png)
+![Screenshot 2](screenshots/screenshot_2.png)

@@ -86,6 +86,7 @@ class GmailStyleDrawer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Drawer(
+      backgroundColor: Colors.white,
       width: MediaQuery.of(context).size.width * 0.85,
       child: SafeArea(
         child: ListView(
